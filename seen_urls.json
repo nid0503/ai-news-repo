@@ -7018,5 +7018,10 @@
     "saved_on": "2026-12-18",
     "source": "The Rundown AI",
     "title": "Claude digs up biology’s hidden secrets"
+  },
+  "https://magazine.sebastianraschka.com/p/roundup-looped-transformers-qwen4": {
+    "saved_on": "2026-12-19",
+    "source": "Ahead of AI (Sebastian Raschka)",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
   }
 }
