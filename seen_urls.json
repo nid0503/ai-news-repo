@@ -7023,5 +7023,10 @@
     "saved_on": "2026-12-19",
     "source": "Ahead of AI (Sebastian Raschka)",
     "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
+  },
+  "https://www.interconnects.ai/p/anthropics-guardrails-against-open": {
+    "saved_on": "2026-12-20",
+    "source": "Interconnects (Nathan Lambert)",
+    "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
   }
 }
