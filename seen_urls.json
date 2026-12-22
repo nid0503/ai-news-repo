@@ -7028,5 +7028,15 @@
     "saved_on": "2026-12-20",
     "source": "Interconnects (Nathan Lambert)",
     "title": "Anthropic’s guardrails against open science will rapidly increase AI risk"
+  },
+  "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42": {
+    "saved_on": "2026-12-22",
+    "source": "Ahead of AI (Sebastian Raschka)",
+    "title": "Is It Still Worth Learning to Code in the Age of AI?"
+  },
+  "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3": {
+    "saved_on": "2026-12-22",
+    "source": "Ahead of AI (Sebastian Raschka)",
+    "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap"
   }
 }
